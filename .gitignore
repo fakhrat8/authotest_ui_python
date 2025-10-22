@@ -1,0 +1,57 @@
+# macOS system
+.DS_Store
+.AppleDouble
+._*
+
+# Editors/IDE
+.vscode/
+.idea/
+
+# Python
+venv/
+.env/
+*.env
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Logs & temp
+*.log
+logs/
+tmp/
+.cache/
+
+# Test artifacts (UI)
+reports/
+report/
+allure-results/
+allure-report/
+screenshots/
+videos/
+downloads/
+artifacts/
+
+# Playwright
+playwright-report/
+test-results/
+playwright/.cache/
+node_modules/
+
+# Selenium / drivers
+drivers/
+*.png
+*.mp4
+
+# Secrets/keys (на всякий случай)
+*.pem
+*.key
+*.secret
